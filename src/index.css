@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-orbitron: 'Orbitron', sans-serif;
+  --font-rajdhani: 'Rajdhani', sans-serif;
+  --font-hind: 'Hind', sans-serif;
+  --color-ffGold: #FFB800;
+  --color-ffOrange: #FF4D00;
+  --color-ffDark: #0A0A0E;
+  --color-ffCard: #14141F;
+  --color-ffNeon: #00F0FF;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  font-family: 'Hind', 'Plus Jakarta Sans', system-ui, sans-serif;
+  background-color: #0A0A0E;
+  color: #F8FAFC;
+}
+
+.font-orbitron {
+  font-family: 'Orbitron', system-ui, sans-serif;
+}
+
+.font-rajdhani {
+  font-family: 'Rajdhani', system-ui, sans-serif;
+}
+
+.font-hind {
+  font-family: 'Hind', system-ui, sans-serif;
+}
+
+.cyber-card {
+  border: 1px solid rgba(255, 184, 0, 0.22);
+  background: linear-gradient(135deg, rgba(20, 20, 31, 0.95) 0%, rgba(10, 10, 14, 0.98) 100%);
+  box-shadow: 0 4px 24px -1px rgba(0, 0, 0, 0.6);
+}
+
+.cyber-card-active {
+  border: 1px solid rgba(255, 77, 0, 0.85);
+  box-shadow: 0 0 16px rgba(255, 77, 0, 0.35);
+}
+
+/* Custom styled sliders */
+input[type=range] {
+  accent-color: #FF4D00;
+}
+
+input[type=range]::-webkit-slider-thumb {
+  cursor: pointer;
+  box-shadow: 0 0 8px rgba(255, 77, 0, 0.6);
+}
